@@ -1,0 +1,35 @@
+channel,detector,reason
+A-1,feature0,Feature 0 has no valid threshold.
+D-2,feature0,Feature 0 has no valid threshold.
+G-2,feature0,Feature 0 has no valid threshold.
+D-7,feature0,Feature 0 has no valid threshold.
+P-4,feature0,Feature 0 has no valid threshold.
+G-3,feature0,Feature 0 has no valid threshold.
+D-8,feature0,No valid features for calibration.
+D-8,all,No valid features for calibration.
+D-9,feature0,No valid features for calibration.
+D-9,all,No valid features for calibration.
+D-12,feature0,Insufficient validation length.
+D-12,all,Insufficient validation length.
+B-1,feature0,No valid features for calibration.
+B-1,all,No valid features for calibration.
+G-7,feature0,No valid features for calibration.
+G-7,all,No valid features for calibration.
+R-1,feature0,No valid features for calibration.
+R-1,all,No valid features for calibration.
+A-6,feature0,No valid features for calibration.
+A-6,all,No valid features for calibration.
+D-13,feature0,No valid features for calibration.
+D-13,all,No valid features for calibration.
+F-3,feature0,Feature 0 has no valid threshold.
+M-6,feature0,Feature 0 has no valid threshold.
+S-2,feature0,Feature 0 has no valid threshold.
+T-5,feature0,Feature 0 has no valid threshold.
+C-2,feature0,Feature 0 has no valid threshold.
+T-12,feature0,Feature 0 has no valid threshold.
+T-13,feature0,Feature 0 has no valid threshold.
+D-14,feature0,Feature 0 has no valid threshold.
+T-9,feature0,Insufficient validation length.
+T-9,all,Insufficient validation length.
+D-16,feature0,Feature 0 has no valid threshold.
+M-7,feature0,Feature 0 has no valid threshold.

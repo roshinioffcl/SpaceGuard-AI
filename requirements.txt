@@ -1,0 +1,13 @@
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# Data processing and anomaly detection
+numpy
+pandas
+
+# Testing
+pytest
+httpx

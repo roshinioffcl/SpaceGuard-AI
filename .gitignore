@@ -1,0 +1,29 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.ipynb_checkpoints/
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Frontend dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+# Generated experiment arrays and model checkpoints
+experiments/**/*.npy
+experiments/**/*.pth
