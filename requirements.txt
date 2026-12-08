@@ -10,4 +10,7 @@ pandas
 
 # Testing
 pytest
+SQLAlchemy
+psycopg[binary]
+python-dotenv
 httpx
